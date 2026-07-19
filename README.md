@@ -6,7 +6,6 @@
 
 A polished OMR checker built with Python, OpenCV, NumPy, and Streamlit. The app reads a multiple-choice answer sheet, detects the document, warps it into a top-down view, identifies filled bubbles, grades the response sheet against a predefined answer key, and shows the result in a clean browser-based UI.
 
-Suggested GitHub description: Browser-based OMR grader built with OpenCV and Streamlit.
 
 ## Why This Project
 This project is a strong computer vision portfolio piece because it demonstrates the full pipeline from image preprocessing to document extraction, bubble analysis, scoring, and presentation. It avoids OCR and deep learning, which makes the logic transparent and easier to study.
