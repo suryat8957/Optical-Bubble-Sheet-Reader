@@ -1,0 +1,25 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit and local tooling
+.streamlit/
+
+# Generated outputs
+output/*
+!output/.gitkeep
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Build / logs
+*.log
+*.tmp
